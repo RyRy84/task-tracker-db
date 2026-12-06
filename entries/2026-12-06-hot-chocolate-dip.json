@@ -1,0 +1,43 @@
+{
+  "id": "2026-12-06-hot-chocolate-dip",
+  "type": "recipe",
+  "title": "Hot Chocolate Dip",
+  "capturedAt": "2026-12-06T11:15:01Z",
+  "sourceEmail": {
+    "subject": "Task",
+    "from": "heatherknippa@gmail.com",
+    "date": "2026-12-06T06:17:30Z",
+    "threadId": "1a24a0047dbe4a44"
+  },
+  "sourceUrl": "https://www.facebook.com/share/r/1GAMWhaFAa/",
+  "reelUrl": "https://www.facebook.com/reel/3074781792854739",
+  "creator": "A Step Away From Chaos",
+  "servings": "",
+  "prepTime": "",
+  "cookTime": "No bake",
+  "ingredients": [
+    "3 scoops Philadelphia No Bake Cheesecake",
+    "3 scoops Cool Whip",
+    "1-2 scoops marshmallow fluff",
+    "1 tbsp chocolate syrup",
+    "1 packet hot chocolate mix",
+    "1/4 cup mini marshmallows (more if desired)",
+    "Christmas sprinkles"
+  ],
+  "instructions": [
+    "Mix the no-bake cheesecake, Cool Whip and marshmallow fluff.",
+    "Once mixed, add the chocolate syrup and hot chocolate mix.",
+    "Top with the mini marshmallows and Christmas sprinkles."
+  ],
+  "notes": "Recipe taken from the Reel caption. No servings or times were given, and \"scoops\" were not defined (no scoop size stated).",
+  "tags": [
+    "recipe",
+    "dessert",
+    "dip",
+    "christmas",
+    "hot-chocolate",
+    "no-bake",
+    "facebook-reel"
+  ],
+  "emailSent": false
+}

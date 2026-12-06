@@ -645,8 +645,15 @@
       "title": "Grinch Fluff",
       "capturedAt": "2026-12-06T11:14:53Z",
       "file": "entries/2026-12-06-grinch-fluff.json"
+    },
+    {
+      "id": "2026-12-06-hot-chocolate-dip",
+      "type": "recipe",
+      "title": "Hot Chocolate Dip",
+      "capturedAt": "2026-12-06T11:15:01Z",
+      "file": "entries/2026-12-06-hot-chocolate-dip.json"
     }
   ],
-  "lastUpdated": "2026-12-06T11:14:53Z",
-  "totalEntries": 92
+  "lastUpdated": "2026-12-06T11:15:01Z",
+  "totalEntries": 93
 }
