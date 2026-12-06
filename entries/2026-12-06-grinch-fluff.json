@@ -1,0 +1,45 @@
+{
+  "id": "2026-12-06-grinch-fluff",
+  "type": "recipe",
+  "title": "Grinch Fluff",
+  "capturedAt": "2026-12-06T11:14:53Z",
+  "sourceEmail": {
+    "subject": "Task",
+    "from": "heatherknippa@gmail.com",
+    "date": "2026-12-06T02:17:15Z",
+    "threadId": "1a249245280399da"
+  },
+  "sourceUrl": "https://www.facebook.com/share/r/1AF1b7ZuUP/",
+  "reelUrl": "https://www.facebook.com/reel/1522441616368701",
+  "creator": "Crafty Morning",
+  "servings": "12",
+  "prepTime": "10 minutes (plus 1 hour chill)",
+  "cookTime": "No bake; chill 1 hour",
+  "ingredients": [
+    "1 (8 oz) package cream cheese, softened",
+    "1 (3.4 oz) packet vanilla pudding mix",
+    "1 1/2 cups cold milk",
+    "1/2 cup powdered sugar",
+    "Green food coloring (3-5 drops)",
+    "1 container Cool Whip",
+    "3 cups mini marshmallows",
+    "Red and green sprinkles",
+    "Whipped cream and maraschino cherries, for garnish"
+  ],
+  "instructions": [
+    "Whisk the cold milk into the vanilla pudding until no lumps remain. Mix in 3-5 drops of green food coloring.",
+    "In a separate bowl, beat the cream cheese and powdered sugar until smooth.",
+    "Mix the pudding mixture into the cream cheese until well combined, then fold in the Cool Whip.",
+    "Add the mini marshmallows and stir until coated. Cover and chill at least 1 hour.",
+    "Serve topped with whipped cream, sprinkles and a maraschino cherry."
+  ],
+  "notes": "The Reel itself only says \"Must make Christmas dessert!\"; the creator's pinned comment links the recipe at https://myheavenlyrecipes.com/grinch-fluff-recipe/, and the quantities and steps above come from that page. Leftovers keep 2-3 days in an airtight container; it can be made the night before.",
+  "tags": [
+    "recipe",
+    "dessert",
+    "christmas",
+    "no-bake",
+    "facebook-reel"
+  ],
+  "emailSent": false
+}

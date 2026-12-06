@@ -638,8 +638,15 @@
       "title": "Christmas Reindeer Chow",
       "capturedAt": "2026-11-27T22:09:15Z",
       "file": "entries/2026-11-27-christmas-reindeer-chow.json"
+    },
+    {
+      "id": "2026-12-06-grinch-fluff",
+      "type": "recipe",
+      "title": "Grinch Fluff",
+      "capturedAt": "2026-12-06T11:14:53Z",
+      "file": "entries/2026-12-06-grinch-fluff.json"
     }
   ],
-  "lastUpdated": "2026-11-27T22:09:15Z",
-  "totalEntries": 91
+  "lastUpdated": "2026-12-06T11:14:53Z",
+  "totalEntries": 92
 }
