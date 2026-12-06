@@ -659,8 +659,15 @@
       "title": "Crockpot Loaded Baked Potato Soup",
       "capturedAt": "2026-12-06T11:15:10Z",
       "file": "entries/2026-12-06-crockpot-loaded-baked-potato-soup.json"
+    },
+    {
+      "id": "2026-12-06-4-ingredient-cheesy-beef-crescent-roll-bake",
+      "type": "recipe",
+      "title": "4-Ingredient Cheesy Beef Crescent Roll Bake",
+      "capturedAt": "2026-12-06T11:15:20Z",
+      "file": "entries/2026-12-06-4-ingredient-cheesy-beef-crescent-roll-bake.json"
     }
   ],
-  "lastUpdated": "2026-12-06T11:15:10Z",
-  "totalEntries": 94
+  "lastUpdated": "2026-12-06T11:15:20Z",
+  "totalEntries": 95
 }
