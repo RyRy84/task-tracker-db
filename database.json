@@ -666,8 +666,15 @@
       "title": "4-Ingredient Cheesy Beef Crescent Roll Bake",
       "capturedAt": "2026-12-06T11:15:20Z",
       "file": "entries/2026-12-06-4-ingredient-cheesy-beef-crescent-roll-bake.json"
+    },
+    {
+      "id": "2026-12-09-easy-christmas-sugar-cookie-fudge",
+      "type": "recipe",
+      "title": "Easy Christmas Sugar Cookie Fudge",
+      "capturedAt": "2026-12-09T22:09:40Z",
+      "file": "entries/2026-12-09-easy-christmas-sugar-cookie-fudge.json"
     }
   ],
-  "lastUpdated": "2026-12-06T11:15:20Z",
-  "totalEntries": 95
+  "lastUpdated": "2026-12-09T22:09:40Z",
+  "totalEntries": 96
 }
