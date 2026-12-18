@@ -680,8 +680,15 @@
       "title": "Garlic Parmesan Chicken and Rice Skillet",
       "capturedAt": "2026-12-18T02:15:34Z",
       "file": "entries/2026-12-17-garlic-parmesan-chicken-and-rice-skillet.json"
+    },
+    {
+      "id": "2026-12-17-slow-cooker-cheesy-ground-beef-and-potato-stew",
+      "type": "recipe",
+      "title": "Slow Cooker Cheesy Ground Beef and Potato Stew",
+      "capturedAt": "2026-12-18T02:15:34Z",
+      "file": "entries/2026-12-17-slow-cooker-cheesy-ground-beef-and-potato-stew.json"
     }
   ],
   "lastUpdated": "2026-12-18T02:15:34Z",
-  "totalEntries": 97
+  "totalEntries": 98
 }
