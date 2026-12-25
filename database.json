@@ -687,8 +687,15 @@
       "title": "Slow Cooker Cheesy Ground Beef and Potato Stew",
       "capturedAt": "2026-12-18T02:15:34Z",
       "file": "entries/2026-12-17-slow-cooker-cheesy-ground-beef-and-potato-stew.json"
+    },
+    {
+      "id": "2026-12-24-creamy-loaded-baked-potato-soup-with-instant-mashed-potatoes",
+      "type": "recipe",
+      "title": "Creamy Loaded Baked Potato Soup with Instant Mashed Potatoes",
+      "capturedAt": "2026-12-25T02:16:28Z",
+      "file": "entries/2026-12-24-creamy-loaded-baked-potato-soup-with-instant-mashed-potatoes.json"
     }
   ],
-  "lastUpdated": "2026-12-18T02:15:34Z",
-  "totalEntries": 98
+  "lastUpdated": "2026-12-25T02:16:28Z",
+  "totalEntries": 99
 }
