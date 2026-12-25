@@ -694,8 +694,22 @@
       "title": "Creamy Loaded Baked Potato Soup with Instant Mashed Potatoes",
       "capturedAt": "2026-12-25T02:16:28Z",
       "file": "entries/2026-12-24-creamy-loaded-baked-potato-soup-with-instant-mashed-potatoes.json"
+    },
+    {
+      "id": "2026-12-24-tiger-butter-fudge",
+      "type": "recipe",
+      "title": "Tiger Butter Fudge",
+      "capturedAt": "2026-12-25T11:08:41Z",
+      "file": "entries/2026-12-24-tiger-butter-fudge.json"
+    },
+    {
+      "id": "2026-12-24-chicken-taco-and-rice",
+      "type": "recipe",
+      "title": "Chicken Taco & Rice",
+      "capturedAt": "2026-12-25T11:08:41Z",
+      "file": "entries/2026-12-24-chicken-taco-and-rice.json"
     }
   ],
-  "lastUpdated": "2026-12-25T02:16:28Z",
-  "totalEntries": 99
+  "lastUpdated": "2026-12-25T11:08:41Z",
+  "totalEntries": 101
 }
