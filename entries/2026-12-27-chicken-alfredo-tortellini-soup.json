@@ -1,0 +1,43 @@
+{
+  "id": "2026-12-27-chicken-alfredo-tortellini-soup",
+  "type": "recipe",
+  "title": "Chicken Alfredo Tortellini Soup",
+  "capturedAt": "2026-12-27T23:09:50Z",
+  "sourceEmail": {
+    "subject": "Task",
+    "from": "heatherknippa@gmail.com",
+    "date": "2026-12-27T22:53:42Z",
+    "threadId": "1a2b9b5da1a784b5"
+  },
+  "sourceUrl": "https://www.facebook.com/share/r/1EbMYzPHFn/",
+  "reelUrl": "https://www.facebook.com/reel/1900498024654524",
+  "creator": "Wellness Daily Glow",
+  "servings": "Not specified",
+  "prepTime": "Not specified",
+  "cookTime": "10 minutes (simmer)",
+  "ingredients": [
+    "Hot broth (type and amount not specified)",
+    "1 whole block cream cheese (weight not specified)",
+    "2 cooked chicken breasts, shredded",
+    "1 bag cheese tortellini (bag size not specified)",
+    "1 handful Parmesan cheese (exact amount not specified)"
+  ],
+  "instructions": [
+    "Heat broth in a large pot until hot.",
+    "Unwrap and drop the whole block of cream cheese directly into the hot broth.",
+    "Shred in two cooked chicken breasts.",
+    "Add a bag of cheese tortellini and a handful of Parmesan cheese.",
+    "Stir together and let simmer for 10 minutes.",
+    "Serve hot (shown garnished with chopped fresh green herbs in the video, though garnish is not mentioned in the audio)."
+  ],
+  "notes": "Extracted from the Reel's spoken audio by Wellness Daily Glow (labeled by Facebook as AI content). The caption and comments did not include a written recipe; the creator asks viewers to comment \"recipe\" for exact measurements. Broth type and amount, cream cheese weight, tortellini bag size, Parmesan amount, seasonings, servings, and prep time are not specified. Explicitly uses no jarred sauce, no flour, and no heavy cream.",
+  "tags": [
+    "recipe",
+    "soup",
+    "chicken",
+    "tortellini",
+    "comfort-food",
+    "facebook-reel"
+  ],
+  "emailSent": false
+}

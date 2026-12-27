@@ -715,8 +715,15 @@
       "title": "Roasted Garlic Potatoes Au Gratin",
       "capturedAt": "2026-12-27T22:09:35Z",
       "file": "entries/2026-12-27-roasted-garlic-potatoes-au-gratin.json"
+    },
+    {
+      "id": "2026-12-27-chicken-alfredo-tortellini-soup",
+      "type": "recipe",
+      "title": "Chicken Alfredo Tortellini Soup",
+      "capturedAt": "2026-12-27T23:09:50Z",
+      "file": "entries/2026-12-27-chicken-alfredo-tortellini-soup.json"
     }
   ],
-  "lastUpdated": "2026-12-27T22:09:35Z",
-  "totalEntries": 102
+  "lastUpdated": "2026-12-27T23:09:50Z",
+  "totalEntries": 103
 }
