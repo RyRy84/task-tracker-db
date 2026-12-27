@@ -708,8 +708,15 @@
       "title": "Chicken Taco & Rice",
       "capturedAt": "2026-12-25T11:08:41Z",
       "file": "entries/2026-12-24-chicken-taco-and-rice.json"
+    },
+    {
+      "id": "2026-12-27-roasted-garlic-potatoes-au-gratin",
+      "type": "recipe",
+      "title": "Roasted Garlic Potatoes Au Gratin",
+      "capturedAt": "2026-12-27T22:09:35Z",
+      "file": "entries/2026-12-27-roasted-garlic-potatoes-au-gratin.json"
     }
   ],
-  "lastUpdated": "2026-12-25T11:08:41Z",
-  "totalEntries": 101
+  "lastUpdated": "2026-12-27T22:09:35Z",
+  "totalEntries": 102
 }
