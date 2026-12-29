@@ -729,8 +729,15 @@
       "title": "One-Pot Kielbasa Cheddar Broccoli Rice",
       "capturedAt": "2026-12-27T23:16:38Z",
       "file": "entries/2026-12-27-one-pot-kielbasa-cheddar-broccoli-rice.json"
+    },
+    {
+      "id": "2026-12-29-cinnamon-brown-sugar-glazed-crescent-rolls",
+      "type": "recipe",
+      "title": "Cinnamon Brown Sugar Glazed Crescent Rolls",
+      "capturedAt": "2026-12-29T19:04:27Z",
+      "file": "entries/2026-12-29-cinnamon-brown-sugar-glazed-crescent-rolls.json"
     }
   ],
-  "lastUpdated": "2026-12-27T23:16:38Z",
-  "totalEntries": 104
+  "lastUpdated": "2026-12-29T19:04:27Z",
+  "totalEntries": 105
 }
