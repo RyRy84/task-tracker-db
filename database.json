@@ -743,8 +743,15 @@
       "title": "Crack Chicken Bake",
       "capturedAt": "2026-12-29T19:05:53Z",
       "file": "entries/2026-12-29-crack-chicken-bake.json"
+    },
+    {
+      "id": "2026-12-31-baked-ground-beef-tacos",
+      "type": "recipe",
+      "title": "Baked Ground Beef Tacos",
+      "capturedAt": "2026-12-31T22:11:19Z",
+      "file": "entries/2026-12-31-baked-ground-beef-tacos.json"
     }
   ],
-  "lastUpdated": "2026-12-29T19:05:53Z",
-  "totalEntries": 106
+  "lastUpdated": "2026-12-31T22:11:19Z",
+  "totalEntries": 107
 }
