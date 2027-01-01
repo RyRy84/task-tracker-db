@@ -757,8 +757,15 @@
       "title": "Taco Lasagna Roll Ups",
       "capturedAt": "2027-01-01T22:12:42Z",
       "file": "entries/2027-01-01-taco-lasagna-roll-ups.json"
+    },
+    {
+      "id": "2027-01-01-easy-one-pan-ramen-chicken",
+      "type": "recipe",
+      "title": "Easy One Pan Ramen Chicken",
+      "capturedAt": "2027-01-01T22:12:42Z",
+      "file": "entries/2027-01-01-easy-one-pan-ramen-chicken.json"
     }
   ],
   "lastUpdated": "2027-01-01T22:12:42Z",
-  "totalEntries": 108
+  "totalEntries": 109
 }
