@@ -750,8 +750,15 @@
       "title": "Baked Ground Beef Tacos",
       "capturedAt": "2026-12-31T22:11:19Z",
       "file": "entries/2026-12-31-baked-ground-beef-tacos.json"
+    },
+    {
+      "id": "2027-01-01-taco-lasagna-roll-ups",
+      "type": "recipe",
+      "title": "Taco Lasagna Roll Ups",
+      "capturedAt": "2027-01-01T22:12:42Z",
+      "file": "entries/2027-01-01-taco-lasagna-roll-ups.json"
     }
   ],
-  "lastUpdated": "2026-12-31T22:11:19Z",
-  "totalEntries": 107
+  "lastUpdated": "2027-01-01T22:12:42Z",
+  "totalEntries": 108
 }
