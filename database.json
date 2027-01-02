@@ -764,8 +764,15 @@
       "title": "Easy One Pan Ramen Chicken",
       "capturedAt": "2027-01-01T22:12:42Z",
       "file": "entries/2027-01-01-easy-one-pan-ramen-chicken.json"
+    },
+    {
+      "id": "2027-01-01-slow-cooker-beef-teriyaki-ramen",
+      "type": "recipe",
+      "title": "Slow Cooker Beef Teriyaki Ramen",
+      "capturedAt": "2027-01-02T02:14:40Z",
+      "file": "entries/2027-01-01-slow-cooker-beef-teriyaki-ramen.json"
     }
   ],
-  "lastUpdated": "2027-01-01T22:12:42Z",
-  "totalEntries": 109
+  "lastUpdated": "2027-01-02T02:14:40Z",
+  "totalEntries": 110
 }
