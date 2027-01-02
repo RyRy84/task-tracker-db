@@ -1,0 +1,34 @@
+{
+  "id": "2027-01-01-ryans-extra-cheesy-hot-sausage-balls",
+  "type": "recipe",
+  "title": "Ryan's Extra Cheesy Hot Sausage Balls",
+  "capturedAt": "2027-01-02T02:22:55Z",
+  "creator": "Ryan Knippa",
+  "servings": "Makes about 30–36 balls",
+  "prepTime": "15 min + 20–30 min chill",
+  "cookTime": "Bake 18–20 minutes at 350°F",
+  "ingredients": [
+    "1 lb hot Jimmy Dean breakfast sausage, at room temperature",
+    "1½ cups Bisquick (cut from 2 cups, since v1 came out too dry)",
+    "16 oz extra sharp cheddar, finely grated from the block: 8 oz Tillamook white extra sharp cheddar + 8 oz yellow extra sharp cheddar",
+    "4 oz cream cheese, softened (added for moisture)",
+    "Milk, 1 tbsp at a time, only if the dough is still crumbly"
+  ],
+  "instructions": [
+    "Heat the oven to 350°F and line a sheet with parchment.",
+    "Mix the sausage and cream cheese by hand, then work in the Bisquick, then add the cheese a handful at a time until it holds together when squeezed.",
+    "Roll firmly packed 1½-inch balls.",
+    "Chill the tray for 20–30 minutes so they hold their shape.",
+    "Bake 18–20 minutes, until golden and 160°F in the center. Don't overbake, because that dries them out."
+  ],
+  "notes": "Ryan's own recipe (v2), written by Ryan Knippa and passed along by his cooking assistant. There is no source Task email and no video link. Makes about 30–36 balls. Prep 15 min + 20–30 min chill, bake 18–20 min. Notes: The hot sausage brings enough heat, so no red pepper is needed. Freeze unbaked and bake from frozen, adding about 5 minutes.\n\nv1, what Ryan made on Jan 1, 2027 (for reference): Made with 1 lb hot Jimmy Dean sausage, 2 cups Bisquick, and 16 oz extra sharp cheddar (8 oz Tillamook white + 8 oz yellow), baked at 350°F for 20–25 min. Result: Good flavor, but too dry after baking. That's why v2 cuts the Bisquick, adds cream cheese, and bakes for less time.\n\nOriginal backup: Allrecipes \"Sausage Balls\" (4.7 stars, ~1,470 ratings), https://www.allrecipes.com/recipe/21649/sausage-balls/ — 1 lb ground pork sausage (room temperature), 2 cups biscuit mix, 12 oz sharp cheddar. Mix the sausage and mix first, then the cheese, with no liquid. Roll about 30 1½-inch balls and bake at 350°F for 20–25 min until 160°F inside.",
+  "tags": [
+    "recipe",
+    "sausage-balls",
+    "sausage",
+    "cheddar",
+    "appetizer",
+    "ryan-original"
+  ],
+  "emailSent": false
+}

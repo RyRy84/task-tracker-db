@@ -771,8 +771,15 @@
       "title": "Slow Cooker Beef Teriyaki Ramen",
       "capturedAt": "2027-01-02T02:14:40Z",
       "file": "entries/2027-01-01-slow-cooker-beef-teriyaki-ramen.json"
+    },
+    {
+      "id": "2027-01-01-ryans-extra-cheesy-hot-sausage-balls",
+      "type": "recipe",
+      "title": "Ryan's Extra Cheesy Hot Sausage Balls",
+      "capturedAt": "2027-01-02T02:22:55Z",
+      "file": "entries/2027-01-01-ryans-extra-cheesy-hot-sausage-balls.json"
     }
   ],
-  "lastUpdated": "2027-01-02T02:14:40Z",
-  "totalEntries": 110
+  "lastUpdated": "2027-01-02T02:22:55Z",
+  "totalEntries": 111
 }
